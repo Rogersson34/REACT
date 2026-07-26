@@ -1,0 +1,11 @@
+function CardNoticia({ titulo, descricao, tipo, imagemURL }) {
+    return (
+        <div className={`card-noticia ${tipo}`}>
+            <img src={imagemURL}></img>
+            <h2>{titulo}</h2>
+            <p>{descricao}</p>
+        </div>
+    )
+}
+
+export default CardNoticia
