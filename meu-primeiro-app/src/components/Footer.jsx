@@ -3,8 +3,15 @@ function Footer() {
         <div style={{ backgroundColor: 'black', color: 'white', textAlign: 'center', padding: '10px' }}>
             <p>Todos os direitos reservados</p>
         </div>
-
     )
 }
 
-export default Footer;
+// const Footer = () => {
+//     return (
+//          <div style={{ backgroundColor: 'black', color: 'white', textAlign: 'center', padding: '10px' }}>
+//             <p>Todos os direitos reservados</p>
+//         </div>
+//     )
+// }
+
+export default Footer

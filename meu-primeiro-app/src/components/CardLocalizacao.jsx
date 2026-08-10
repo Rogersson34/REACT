@@ -4,6 +4,7 @@ function CardLocalizacao({ imagem, cidade, rua, cidadeEstado, email, telefone, h
             <img src={imagem} />
             <h2>{cidade}</h2>
             <div>
+                <p>Aqui temos um endereço</p>
                 <p>{rua}</p>
                 <p>{cidadeEstado}</p>
                 <p>{email}</p>
